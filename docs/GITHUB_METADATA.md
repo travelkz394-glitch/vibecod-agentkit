@@ -22,9 +22,9 @@ Shorter variant (for the GitHub About field, under 350 characters):
 
 - Clean public source archive with pinned dependencies (`requirements.lock`, 33 packages with sha256 hashes)
 - Version 0.2.2: migrations, scoped tokens/RBAC, task idempotency/lease/heartbeat/cancel, memory search/TTL, backup/restore/export, read-only MCP stdio, EN/RU web UI
-- Verified on Python 3.11, 3.12 and 3.13 (20/20 tests in clean environments)
+- Verified in [GitHub Actions run #1](https://github.com/travelkz394-glitch/vibecod-agentkit/actions/runs/53084097413): 20/20 tests in each of nine OS/Python environments; all 12 jobs passed
 - Browser smoke (desktop + mobile 390×844), CSP/XSS checks, pip-audit, gitleaks, ruff, bandit reports in `reports/`
-- GitHub Actions: test matrix, security scanners, browser smoke, Docker build/health/backup checks
+- GitHub Actions: test matrix, security scanners, browser smoke, Docker build/health/backup/restore checks all passed
 
 ## First-run repository settings
 

@@ -89,4 +89,4 @@ The script starts a temporary local server with the current interpreter, checks 
 
 This is a standalone implementation. It contains no proprietary platform database, credentials or customer data. It is not affiliated with OpenAI or any other provider. No usage or adoption claims are made. License: Apache-2.0 (see `LICENSE` and `NOTICE`).
 
-Release 0.2.2: previous test reports and screenshots describe 0.2.1; fresh CI verification is pending. See [release verification](docs/RELEASE_VERIFICATION.md).
+Release 0.2.2 passed all 12 jobs in [GitHub Actions run #1](https://github.com/travelkz394-glitch/vibecod-agentkit/actions/runs/53084097413), including nine OS/Python combinations, security, browser and Docker Compose backup/restore. Historical reports and screenshots describe 0.2.1; see [release verification](docs/RELEASE_VERIFICATION.md) for the exact tested commit.

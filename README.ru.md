@@ -55,4 +55,4 @@
 
 Ни один реальный агент или боевой сервер не затронут. Все проверки проводят работу с временными локальными БД.
 
-Release 0.2.2: previous test reports and screenshots describe 0.2.1; fresh CI verification is pending. See [release verification](docs/RELEASE_VERIFICATION.md).
+Релиз 0.2.2 прошёл все 12 заданий [GitHub Actions](https://github.com/travelkz394-glitch/vibecod-agentkit/actions/runs/53084097413): девять сочетаний ОС/Python, безопасность, браузер и Docker Compose с backup/restore. Старые отчёты и скриншоты относятся к 0.2.1. Подробности и проверенный коммит: [отчёт](docs/RELEASE_VERIFICATION.md).

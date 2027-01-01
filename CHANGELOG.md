@@ -3,7 +3,7 @@
 ## 0.2.2 — release candidate (2027-01-01)
 - Docker healthcheck and hardened Compose CI smoke, authentication check, backup/restore comparison and unconditional cleanup.
 - Corrected backup instructions and clarified historical test evidence.
-- Runtime CI verification pending.
+- Runtime CI verified: [all 12 jobs passed](https://github.com/travelkz394-glitch/vibecod-agentkit/actions/runs/53084097413); Docker Compose build, startup, backup and restore verified.
 
 ## 0.2.1 — public release preparation (2027-01-01)
 - Version bumped to 0.2.1 across package metadata, CLI, API `/health`, UI and docs; `agentkit.__version__` aligned with package version
