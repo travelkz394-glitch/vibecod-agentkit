@@ -1,0 +1,18 @@
+services:
+  agentkit:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      AGENTKIT_TOKEN: ${AGENTKIT_TOKEN:?Set AGENTKIT_TOKEN in .env}
+    volumes:
+      - agentkit-data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp
+volumes:
+  agentkit-data:

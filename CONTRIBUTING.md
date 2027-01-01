@@ -1,0 +1,2 @@
+# Contributing
+Open a GitHub issue to discuss an improvement, then submit a focused pull request with tests and documentation. Use synthetic fixtures. Do not include tokens, real agent memory, proprietary code you do not have rights to, or personal data. Run `python -m unittest discover -s tests -v` before submitting. Preserve read-only MCP and optimistic task updates. Explain changes in behavior and security implications. Contributions are licensed under Apache-2.0; submit only material you have rights to contribute.

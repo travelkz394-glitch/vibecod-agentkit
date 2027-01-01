@@ -1,0 +1,47 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local databases and data
+data/
+*.db
+*.db-*
+*.db-wal
+*.db-shm
+*.sqlite*
+*.sqlite3*
+
+# Python environments, caches and build output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.bandit
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Logs, temporary files and archives
+*.log
+*.tmp
+*.temp
+*.bak
+*.zip
+*.tar.gz
+*.tgz
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

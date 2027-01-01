@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vibecod-agentkit": {
+      "command": "/absolute/path/to/.venv/bin/python",
+      "args": ["-m", "agentkit.mcp_server"],
+      "env": {"AGENTKIT_DB": "/absolute/path/to/data/agentkit.db"}
+    }
+  }
+}

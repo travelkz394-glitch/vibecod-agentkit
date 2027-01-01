@@ -1,0 +1,25 @@
+VibeCod AgentKit 0.2.1 — test summary (2027-01-01)
+
+Clean install in a fresh virtual environment for each Python version:
+  python -m pip install --require-hashes -r requirements.lock
+  python -m pip install --no-deps .
+  python -m unittest discover -s tests -v
+
+Python 3.13.5 — Ran 20 tests — OK
+Python 3.11.18 — Ran 20 tests — OK
+Python 3.12.16 — Ran 20 tests — OK
+
+CLI smoke:
+  python -m agentkit version  ->  0.2.1
+  installed console scripts in the virtual environment: agentkit, agentkit-mcp
+  python -m agentkit.mcp_server (official mcp Python client, stdio, from outside the source directory):
+    5 read-only tools: list_agents, list_tasks, list_memory, list_quotas, list_events; call_tool OK
+
+Other checks (see reports/README.md and docs/SECURITY_REVIEW_RU.md):
+  compileall — OK
+  node --check agentkit/static/app.js — OK
+  ruff (E/F) — 0 findings
+  bandit — 0 high, 0 low, 2 medium reviewed false positives (B608 table allowlist)
+  pip-audit — 33 locked dependencies, 0 known vulnerabilities
+  gitleaks 8.30.1 — 0 leaks
+  Playwright browser smoke — OK (desktop 1440x900, mobile 390x844, CSP/XSS/version 0.2.1)

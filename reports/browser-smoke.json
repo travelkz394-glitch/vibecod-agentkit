@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "UI shows version 0.2.1",
+    "CSP header present and restrictive",
+    "CSP blocks inline script injection",
+    "login with token",
+    "RU/EN toggle",
+    "agent create and HTML rendered as text (no XSS)",
+    "task create/edit and version conflict notice",
+    "memory note create, search, delete",
+    "quota snapshot create visible",
+    "desktop screenshot saved",
+    "mobile 390x844 login, RU, task list, no horizontal overflow, screenshot"
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "ok": true
+}
